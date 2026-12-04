@@ -1,7 +1,7 @@
 
 ### Hello, I'm Dimitri AIGLE 👋
 
-lion eagle 🦁🦅 — I'm from the French West Indies, and I code with Sun 🌞 and Style ✨ (FWICSS)
+Eagle 🦅 — I'm from the French West Indies, and I code with Sun 🌞 and Style ✨ (FWICSS)
 
 I am 26 years old and proud to be a Leo! Born on August 3rd, 2000, I'm passionate about technology, video games, and continuous learning.
 
@@ -93,5 +93,5 @@ Here is my homemade daytime ☀️ counter before next year ⏱ **28 day before 
 #
 Added the `thu 7 Oct 2023`
 #
-Last update on Thu Dec 03 2026
-🤖 This README.md is updated with wickedness, by Dimbot 🦁️
+Last update on Fri Dec 04 2026
+🤖 This README.md is updated with cruelty, by Dimbot 🦁️
