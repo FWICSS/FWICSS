@@ -23,8 +23,8 @@ Feel free to explore my projects and reach out for exciting collaborations!
 [![Build log](https://img.shields.io/badge/Build_log-1A1A1A?style=for-the-badge&logo=githubactions&logoColor=white)](https://dimitriaigle.fr/build-log)
 
 ### About me
-I am 26 years old... But I will be 27 in 215 days 🎉
-Here is my homemade daytime ☀️ counter before next year ⏱ **1 day before 2027 ⏱**
+I am 26 years old... But I will be 27 in 214 days 🎉
+Here is my homemade daytime ☀️ counter before next year ⏱ **365 day before 2028 ⏱**
 
 ---
 
@@ -93,5 +93,5 @@ Here is my homemade daytime ☀️ counter before next year ⏱ **1 day before 2
 #
 Added the `thu 7 Oct 2023`
 #
-Last update on Thu Dec 31 2026
-🤖 This README.md is updated with wickedness, by Dimbot 🦁️
+Last update on Fri Jan 01 2027
+🤖 This README.md is updated with cruelty, by Dimbot 🦁️
